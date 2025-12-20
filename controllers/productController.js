@@ -1,4 +1,4 @@
-// controllers/productController.js
+// // controllers/productController.js
 
 const Product = require('../models/productModel');
 const asyncHandler = require('express-async-handler');
@@ -22,3 +22,13 @@ const getProductById = asyncHandler(async (req, res) => {
 });
 
 module.exports = { getProducts, getProductById };
+
+
+
+
+
+
+
+
+
+
